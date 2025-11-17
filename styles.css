@@ -1,0 +1,373 @@
+/* RESET */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: #f2e6bc;
+  color: #3a2626;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* ========================================================= */
+/* ======================= HEADER ========================== */
+/* ========================================================= */
+
+.top-header {
+  background-color: #811830;
+  padding: 6px 0;
+  color: #fbead3;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo img {
+  height: 38px;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+}
+
+.main-nav a {
+  color: #fcecd0;
+  text-decoration: none;
+  position: relative;
+  font-size: 0.95rem;
+}
+
+.main-nav a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  height: 2px;
+  background: #fcecd0;
+  width: 0%;
+  transition: 0.25s;
+}
+
+.main-nav a:hover::after {
+  width: 100%;
+}
+
+.header-icons img {
+  height: 20px;
+}
+
+
+
+/* ========================================================= */
+/* ======================== HERO ============================ */
+/* ========================================================= */
+
+.hero {
+  background: #f2e6bc;
+  padding: 60px 0 80px;
+  position: relative;
+}
+
+.hero-sub {
+  font-size: 40px;
+  color: #005fa3;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.hero-title-top {
+  font-size: 120px;
+  font-family: "Playfair Display", serif;
+  color: #82172a;
+  letter-spacing: 8px;
+}
+
+.hero-title-bottom {
+  font-size: 200px;
+  font-family: "Playfair Display", serif;
+  color: #82172a;
+  letter-spacing: 14px;
+  line-height: 0.9;
+}
+
+.hero-desc-block {
+  margin-top: 40px;
+  max-width: 850px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.hero-desc-block h2 {
+  color: #82172a;
+  font-family: "Playfair Display", serif;
+  font-size: 34px;
+  letter-spacing: 5px;
+  margin-bottom: 14px;
+}
+
+.hero-desc-block p {
+  font-size: 20px;
+  line-height: 1.65;
+}
+
+/* Horses around HERO */
+.hero-horse {
+  position: absolute;
+  pointer-events: none;
+}
+
+.hero-horse-top {
+  width: 110px;
+  top: 50px;
+  right: 600px;
+  transform: rotate(-12deg);
+}
+
+.hero-horse-top-right {
+  width: 135px;
+  top: 140px;
+  right: 320px;
+  transform: rotate(12deg);
+}
+
+.hero-horse-far-right {
+  width: 160px;
+  top: 80px;
+  right: 20px;
+  transform: rotate(4deg);
+}
+
+.hero-horse-right-bottom {
+  width: 120px;
+  top: 330px;
+  right: 40px;
+  transform: rotate(18deg);
+}
+
+
+
+/* ========================================================= */
+/* ===================== ICON STRIP ========================= */
+/* ========================================================= */
+
+.icon-strip {
+  background: #811830;
+  padding: 10px 0;
+}
+
+.icon-strip-inner {
+  text-align: center;
+}
+
+.icon-strip-inner img {
+  width: 600px;
+}
+
+
+
+/* ========================================================= */
+/* ==================== BOARD SECTION ======================= */
+/* ========================================================= */
+
+.board-section {
+  padding: 70px 0 30px;
+}
+
+.board-inner {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr 1fr;
+  align-items: center;
+}
+
+.board-center img {
+  width: 520px;
+  margin-inline: auto;
+}
+
+.board-left img {
+  width: 180px;
+  margin-right: 100px;
+  margin-bottom: 250px;
+  transform: rotate(-6deg);
+}
+
+.board-right img {
+  width: 140px;
+  margin-left: 100px;
+  margin-bottom: 300px;
+  transform: rotate(6deg);
+}
+
+.horse-row {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 38px;
+}
+
+.horse-row img {
+  height: 95px;
+}
+
+
+
+/* ========================================================= */
+/* ==================== PROMO TEXT (1.png) ================== */
+/* ========================================================= */
+
+.promo-text-section {
+  padding: 60px 0 20px;
+}
+
+.promo-text-inner img {
+  width: 480px;
+}
+
+
+
+/* ========================================================= */
+/* ===================== GIFT VISUAL ======================== */
+/* ========================================================= */
+
+.gift-visual-section {
+  padding: 20px 0 100px;
+}
+
+.gift-visual-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 0 auto;
+}
+
+.gift-left img {
+  width: 340px;
+  transform: rotate(-8deg);
+}
+
+.gift-right {
+  position: relative;
+  height: 450px;
+  top: 80px;
+}
+
+.gift-phone {
+  width: 260px;
+  position: absolute;
+  right: 80px;
+  transform: rotate(4deg);
+  z-index: 3;
+}
+
+.gift-envelope {
+  width: 280px;
+  position: absolute;
+  right: 200px;
+  bottom: -60px;
+  transform: rotate(-8deg);
+  z-index: 2;
+}
+
+
+
+/* ========================================================= */
+/* ========================= FOOTER ========================= */
+/* ========================================================= */
+
+.site-footer {
+  background: #811830;
+  color: #e3d1b5;
+  padding-top: 40px;
+  padding-bottom: 20px;
+}
+
+.footer-wrapper {
+  text-align: center;
+}
+
+/* TITLE */
+.footer-title {
+  font-family: "Playfair Display", serif;
+  font-size: 32px;
+  letter-spacing: 6px;
+  margin-bottom: 25px;
+  color: #f7e8d4;
+}
+
+/* INFO TEXT */
+.footer-info {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #f7e8d4;
+  margin-bottom: 40px;
+}
+
+.footer-info p {
+  margin: 6px 0;
+}
+
+/* BOTTOM PART: icons left + email right */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-top: 10px;
+}
+
+/* LEFT SOCIAL AREA */
+.footer-follow {
+  text-align: center;
+}
+
+.footer-follow p {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.footer-follow img {
+  height: 32px;
+}
+
+/* RIGHT EMAIL AREA */
+.footer-email {
+  text-align: center;
+}
+
+.footer-email p {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.footer-newsletter-form input {
+  width: 260px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 20px;
+  background: #f2e6bc;
+  color: #6d2424;
+  font-size: 15px;
+  text-align: center;
+}
+
+/* bottom bar */
+.footer-bottom-bar {
+  background: #811830;
+  height: 28px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  margin-top: 30px;
+}
